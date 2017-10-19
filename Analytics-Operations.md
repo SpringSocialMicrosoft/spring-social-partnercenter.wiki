@@ -13,6 +13,8 @@ final PartnerCenterResponse<PartnerLicensesDeploymentInsights> partnerDeployment
 
 ***
 #### Get partner licenses usage information
+Get partner licenses usage information aggregated to include all customers.
+
 ```java
 final AnalyticsOperations analyticsOperations = partnerCenterAdmin.getAnalyticsOperations();
 final PartnerCenterResponse<PartnerLicensesUsageInsights> partnerUsage = analyticsOperations.getPartnerLicensesUsageInsights().getBody();
@@ -20,6 +22,8 @@ final PartnerCenterResponse<PartnerLicensesUsageInsights> partnerUsage = analyti
 
 ***
 #### Get customer licenses deployment information
+
+Get licenses deployment insights for a specific customer
 ```java
 final AnalyticsOperations analyticsOperations = partnerCenterAdmin.getAnalyticsOperations();
 final ResponseEntity<PartnerCenterResponse<CustomerLicensesDeploymentInsights>> customerDeployments = analyticsOperations.getCustomerLicensesDeploymentInsights("00000000-0000-0000-0000-000000000001");
@@ -27,6 +31,8 @@ final ResponseEntity<PartnerCenterResponse<CustomerLicensesDeploymentInsights>> 
 
 ***
 #### Get customer licenses usage information
+Get licenses deployment insights for a specific customer.
+
 ```java
 final AnalyticsOperations analyticsOperations = partnerCenterAdmin.getAnalyticsOperations();
 final ResponseEntity<PartnerCenterResponse<CustomerLicensesUsageInsights>> customerLicensesUsageInsights = analyticsOperations.getCustomerLicensesUsageInsights("00000000-0000-0000-0000-000000000001");
