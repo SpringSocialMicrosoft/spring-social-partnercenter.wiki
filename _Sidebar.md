@@ -1,1 +1,2 @@
-[[Scenarios|Scenarios]]
+* [[Scenarios|Scenarios]]
+  - [[Analytics Operations|Analytics Operations]]
