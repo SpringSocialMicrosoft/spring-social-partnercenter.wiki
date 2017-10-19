@@ -2,4 +2,4 @@
   - [[Analytics Operations|Analytics Operations]]
   - [[Audit Operations|Audit Operations]]
 * Model
-  - PartnerLicensesDeploymentInsights
+  - [PartnerLicensesDeploymentInsights|Partner Licenses Deployment Insights]
