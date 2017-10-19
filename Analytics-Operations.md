@@ -17,3 +17,10 @@ final PartnerCenterResponse<PartnerLicensesDeploymentInsights> partnerDeployment
 final AnalyticsOperations analyticsOperations = partnerCenterAdmin.getAnalyticsOperations();
 final PartnerCenterResponse<PartnerLicensesUsageInsights> partnerUsage = analyticsOperations.getPartnerLicensesUsageInsights().getBody();
 ```
+
+***
+#### Get customer licenses deployment information
+```java
+final AnalyticsOperations analyticsOperations = partnerCenterAdmin.getAnalyticsOperations();
+final ResponseEntity<PartnerCenterResponse<CustomerLicensesDeploymentInsights>> customerDeployments = analyticsOperations.getCustomerLicensesDeploymentInsights("00000000-0000-0000-0000-000000000001");
+```
